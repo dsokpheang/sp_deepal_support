@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T01:51:56Z",
+  "generated": "2026-12-29T02:22:51Z",
   "apps": [
     {
       "package": "com.sp.deepalkit",
       "label": "SP Deepal Kit",
-      "versionName": "1.5.71",
-      "versionCode": 718,
-      "file": "sp.deepal.kit.v1.5.71.718.apk",
-      "size": 4440863,
-      "sha256": "63329f132d9a094867075dfe2442479c3ae128015988e18c5f97ba426fa9a17d"
+      "versionName": "1.5.75",
+      "versionCode": 722,
+      "file": "sp.deepal.kit.v1.5.75.722.apk",
+      "size": 4444959,
+      "sha256": "f22a0596445006c77ec1626f600d17917dd9df640d9fbe2d823c9de26e53e682"
     },
     {
       "package": "com.sp.files",
@@ -23,11 +23,11 @@
     {
       "package": "com.sp.home",
       "label": "SP Home",
-      "versionName": "1.2.54",
-      "versionCode": 132,
-      "file": "sp.home.v1.2.54.132.apk",
+      "versionName": "1.2.55",
+      "versionCode": 133,
+      "file": "sp.home.v1.2.55.133.apk",
       "size": 304889,
-      "sha256": "9aed5321f248991fe84e8983dbdb14e9d6f061a21aa256b771263c73c77a5f93"
+      "sha256": "5b823dc8967471f584d4f44d8d44665b71de5c8e978f994cdfd4814e7f70f508"
     },
     {
       "package": "com.sp.kb",
@@ -41,11 +41,11 @@
     {
       "package": "com.sp.map",
       "label": "SP Map",
-      "versionName": "1.3.60",
-      "versionCode": 274,
-      "file": "sp.map.v1.3.60.274.apk",
+      "versionName": "1.3.62",
+      "versionCode": 276,
+      "file": "sp.map.v1.3.62.276.apk",
       "size": 11727662,
-      "sha256": "3b9714d5f957504cb0a8a0128b438092cde1759c5c291d3e1afb3aba85c27618"
+      "sha256": "6b1cd35eea2fd5eadf022e50d54fa31e0480866ae510213c6f8cb1e3e293dea4"
     },
     {
       "package": "com.sp.media",
@@ -1174,11 +1174,11 @@
     {
       "package": "com.sp.cast",
       "label": "SP Cast",
-      "versionName": "1.2.36",
-      "versionCode": 114,
-      "file": "sp.cast.v1.2.36.114.apk",
+      "versionName": "1.2.37",
+      "versionCode": 115,
+      "file": "sp.cast.v1.2.37.115.apk",
       "size": 202427,
-      "sha256": "28f3a770f18e628beb8a076600927f0be25e9f23b3e1487ff406f0a9245fd598"
+      "sha256": "ef7fd2ae23a8fac603ed802f1b4ba140a142e4dcbc74b3f8714b95da6da7a7cd"
     }
   ],
   "external": [
